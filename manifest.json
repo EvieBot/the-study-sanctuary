@@ -1,0 +1,16 @@
+{
+  "name": "The Study Sanctuary",
+  "short_name": "Study Sanctuary",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffafc",
+  "theme_color": "#f7eaf1",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
